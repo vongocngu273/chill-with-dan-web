@@ -61,3 +61,5 @@ blockquote{margin:18px 0;padding:18px 22px;background:var(--tint);border-radius:
 @media(max-width:820px){.hero,.pair,.ask,.doc{grid-template-columns:minmax(0,1fr)}.bar{padding:14px 0}.bar nav{gap:0 18px;font-size:.95rem}.state{border-radius:22px;font-size:.97rem}}
 @media(max-width:400px){.bar nav{gap:0 13px;font-size:.88rem}}
 @media(max-width:620px){table{min-width:0}thead{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}tr,td{display:block}tr{padding:14px 18px;border-bottom:1px solid var(--line)}tr:last-child{border:0}td{padding:0;border:0}td:first-child{font-weight:600}td:first-child a{font-weight:400}td+td{margin-top:8px}td+td:before{content:attr(data-l) ": ";color:var(--soft)}}
+
+/*0.8*/.shots img{height:auto}.shots+.pair{margin-top:52px}:not(.tint)>.wrap>.ask div{background:var(--tint)}
